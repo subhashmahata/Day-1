@@ -1,3 +1,16 @@
- 	Source or version control
+ 	1.Source or version control
 -used to manage and track changes in source code..
-	Gita
+
+	2.Git
+  ->git init  
+-we initialized a folder as git repository
+-git config user.email
+-git config user.name 
+-Any change file add,delete, text content change) in that folder (git repo)
+-git add --all 
+-git comit-m "value"
+
+
+3. GitHub 
+4. Web Basics
+5. Static site
